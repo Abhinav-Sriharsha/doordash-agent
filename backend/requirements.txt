@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+livekit
+livekit-agents
+livekit-plugins-deepgram
+livekit-plugins-cartesia
+livekit-plugins-silero
+anthropic
+langgraph
+langchain-anthropic
+websockets
+httpx
+cerebras-cloud-sdk
+livekit-plugins-openai
